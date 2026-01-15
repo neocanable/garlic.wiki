@@ -1,0 +1,1 @@
+To compensate for the missing native part in Garlic's reverse engineering, I decided to develop a disassembler engine called **Rosemary**.
